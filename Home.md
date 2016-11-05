@@ -89,7 +89,7 @@ and the DBP API, without you having to update your plugin. So, if something chan
 
 = Where can I see the plugin demo in action? =
 
-You can see a demo of the plugin here: http://ministrystaff.org/dbp-bible/
+You can see a demo of the plugin here: http://www.ministrystarters.com/
 
 =Do you have sample HTML to paste into my Post or Page that will create the respective dropdowns? =
 
